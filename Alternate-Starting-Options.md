@@ -2,7 +2,7 @@ Alternate Perspective features a total of 12 different starting scenarios, which
 
 Further, for most option available, Helgen will be an everyday town that you can go to, sell your junk, and move on. The Vanilla Intro will only play if you either manually decide to play through it, by talking to Helgen's Innkeeper and choosing the appropriate option, or through some quests explicit request.
 
-That all being said, here are the main categories for Alternate Perspective's default starts:
+## Default Starting Options
 - _Default_  
 Starting the Game without a Quest. This will be chosen if you didnt talk to the Dragon or the Quest selected in the Menu is invalid (doesnt exist)
 - _Regular at an Inn_  
