@@ -6,6 +6,9 @@ The debuff received in this scenario is a [disease](https://en.uesp.net/wiki/Sky
 ## The Game doesn't start / "New Game" results in an infinite Loading Screen
 Make sure you have no other Alternate Start mods installed beside Alternate Perspective.
 
+## The Messenger/Matlara doesn't have any Dialogue
+Ensure Alternate Perspective loads at the bottom of your Load-Order.
+
 ## In the Starting Cell, when talking to the Messenger, no menu appears
 This should no longer happen if you are on V4.0 or higher. Ensure that the file `AlternatePerspectiveMenu.swf` is present in the mods translation folder.
 
@@ -13,9 +16,6 @@ This should no longer happen if you are on V4.0 or higher. Ensure that the file 
 - Ensure you have [JContainers](https://www.nexusmods.com/skyrimspecialedition/mods/16495) installed correctly
 - Some add-ons may need to be manually updated to be compatible with V4 of Alternate Perspective. This has to be done by the author themselves, guides for this process can be found in the Wiki here as well.
 - If the mod has been updated through the automatic update process it may also be that some values in the json are capitalized incorrectly. In particular, all key-values in the json must be lower case. You can check that this is the case by manually opening the json and editing the values as needed. The files are located under `Data/SKSE/AlternatePerspective/`.
-
-## The Messenger/Matlara doesn't have any Dialogue
-Ensure Alternate Perspective loads at the bottom of your Load-Order.
 
 ## I talked to Matlara, but cannot rent a bed / Matlara does not show me to my bed
 This is usually due to another mod making changes to Matlara's NPC instance (For example, NPC overhauls almost always do this). Thus changes made by Alternate Perspective do not correctly apply to Matlara leading to this issue.
