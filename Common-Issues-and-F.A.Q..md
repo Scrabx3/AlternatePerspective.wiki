@@ -45,7 +45,7 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 
 ## During the Intro, I followed Ralof into the Watchtower but Alduin does not break the Wall to jump through
 - This is a bug in the Vanilla Game which can happen at random.
-- If you encounter this, open the console: Click on the part of the wall which is normally being broken by Alduin and type "disable" to break the wall manually OR type "tcl" and clip through it
+- If you encounter this, open the console: Click on the part of the wall which is normally being broken by Alduin and type "disable" to break the wall manually **or** type "tcl" and clip through it
 
 ## During the Intro, Alduin lands before Skaleis Shop but doesn't fly away again
 - This is a bug in the Vanilla which can happen at random.
