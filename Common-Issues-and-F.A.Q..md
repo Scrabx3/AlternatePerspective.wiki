@@ -1,8 +1,3 @@
-# F.A.Q.
-## In the `Left for Dead` start, the debuff I receive stays active indefinitely
-The debuff received in this scenario is a [disease](https://en.uesp.net/wiki/Skyrim:Disease)
-
-# Common Issues
 ## The Game doesn't start / "New Game" results in an infinite Loading Screen
 Make sure you have no other Alternate Start mods installed beside Alternate Perspective.
 
@@ -53,3 +48,6 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 
 ## After starting the intro and entering Helgen Keep, my UI stays invisible
 This is a bug in `TrueHUD` and has nothing to do with Alternate Perspective. The issue occurs in every instance where the Papyrus function `SetCartHUD()` is being used
+
+## In the `Left for Dead` start, the debuff I receive stays active indefinitely
+The debuff received in this scenario is a [disease](https://en.uesp.net/wiki/Skyrim:Disease)
