@@ -3,7 +3,7 @@ Each of the default starts is intended to feel at least somewhat unique, avoidin
 
 Further, for most option available, Helgen will be an everyday town that you can go to, sell your junk, and move on. The Vanilla Intro will only play if you either manually decide to play through it, by talking to Helgen's Innkeeper and choosing the appropriate option, or through some quests explicit request.
 
-# Default Starting Options
+## Default Starting Options
 - _Default_  
 Starting the Game without a Quest. This will be chosen if you didnt talk to the Dragon or the Quest selected in the Menu is invalid (doesnt exist)
 - _Regular at an Inn_  
