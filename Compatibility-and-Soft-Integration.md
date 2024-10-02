@@ -1,0 +1,39 @@
+Alternate Perspective restricts its influence to Helgen and its immediate surroundings. If your mod does not interact with Helgen, it is most likely compatible and the worst-case incompatibility could be the mention of dragons before the intro has started.  
+More interesting is that, unlike other Alternate Start mods, Alternate Perspective does not skip the Intro Quest. This is the very essence that puts it apart from its competitors but it also creates a new kind of incompatibility with mods that want to know if the intro is currently active. Luckily, it is very easy to account for this behavior without requiring major changes to the affected project or creating a dependency to Alternater Perspective.
+
+## MQQuickstart
+The GlobalVariable MQQuickstart is used by the game to distinct different behaviors of MQ101. In particular
+- a value of 0 signals that the default Vanilla Intro should be played
+- the values 1-4 represent different quick start behaviors used by the original devs
+Alternate Perspectives leverages this variable and sets it to
+- 6 for its own slightly altered Vanilla Intro
+- 7 for its own default behavior
+
+In other words, you can easily check if Alternate Perspective is installed through conditions by checking if this value is greater than 5.
+
+## MQ101 Quest Stages
+Another way of analyzing the presence of Alternate Perspective and its current state is by checking for the quest stage of MQ101.  
+In the *Vanilla* game, MQ101 behaves the following way:
+- On `New Game` the stage of this quest will be set to `Stage 10` instantaneously.
+- `Stage 250` signals that the keep has been entered.
+- `Stage 1000` marks the completion of the intro quest (MQ101, Unbound).
+
+In *Alternate Perspective*, the stages have been slightly expanded:
+- On `New Game` the stage will stagnate on `Stage 0`.
+- Once the Intro is being enabled by talking to Helgen's Innkeeper, the Stage of MQ101 will be set to `Stage 1`.
+- `Stage 5` is set when sleeping the next time in Helgen's Inn. The altered intro sequence will start once the player leaves the Inn.
+- Once the Player enters Helgen's exterior, the quest stages will follow the same behavior as in the Vanilla game, beginning at `Stage 10`.
+
+There are also some special quest stages:
+- `Stage 4` can be manually set, causing Alternate Perspective to instantaneously start the Vanilla Intro (MQQuickstart = 6)  
+Note that while it is possible and encouraged to set this stage through 3rd party mods when desired, Helgen and its immediate surrounding cell's **must** be unloaded when this stage is set, otherwise the Intro may glitch out.
+
+## Compatibility with Alternate Perspective
+Before Alternate Perspective, the *correct* way to check if the Intro is completed, was to check if MQ101 is either above `Stage 250` or if `Stage 1000` has been completed.  
+In order to improve compatibility with Alternate Perspective, all you have to do is add the following check to your code, either as a condition or through Papyrus:
+```
+[Vanilla Intro Completed Check] AND
+GetValue . MQQuickstart < 6 OR
+GetStage . MQ101 < 10
+```
+You check if the intro is completed using your old method, and then that either AlternatePerspective is **not** installed (MQQuickstart < 6) **or** that the intro sequence is not currently playing (MQ101 Stage < 10)
