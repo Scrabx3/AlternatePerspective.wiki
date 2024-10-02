@@ -35,8 +35,8 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 - If the Intro still does not progress, type the following into your console line by line:
   - `setstage mq101 120`
   - `setstage mq101 130`
-  - `setstage mq101 140`
-  This should force the Intro to progress.
+  - `setstage mq101 140`  
+This should force the Intro to progress.
 
 ## During the Intro, I followed Ralof into the Watchtower but Alduin does not break the Wall to jump through
 - This is a bug in the Vanilla Game which can happen at random.
