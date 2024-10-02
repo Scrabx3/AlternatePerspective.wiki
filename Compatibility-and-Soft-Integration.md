@@ -29,11 +29,13 @@ There are also some special quest stages:
 Note that while it is possible and encouraged to set this stage through 3rd party mods when desired, Helgen and its immediate surrounding cell's **must** be unloaded when this stage is set, otherwise the Intro may glitch out.
 
 ## Compatibility with Alternate Perspective
-Before Alternate Perspective, the *correct* way to check if the Intro is completed, was to check if MQ101 is either above `Stage 250` or if `Stage 1000` has been completed.  
-In order to improve compatibility with Alternate Perspective, all you have to do is add the following check to your code, either as a condition or through Papyrus:
+Before Alternate Perspective, the *correct* way to check if the Intro is completed, was to check if MQ101 is either above `Stage 250` or if `Stage 1000` has been completed. In order to improve compatibility with Alternate Perspective, in addition to your previous check, you now also want to control that Alternate Perspective is installed by looking into the `MQQuickstart` variable and, if it is installed, that MQ101 is below `Stage 10` (as otherwise the intro is currently active).  
+As a condition this would look like so:
 ```
-[Vanilla Intro Completed Check] AND
-GetValue . MQQuickstart < 6 OR
+GetStage . MQ101 > 250 OR // or IsCompleted . MQ101 == 1
+GetValue . MQQuickstart > 5 AND
 GetStage . MQ101 < 10
 ```
-You check if the intro is completed using your old method, and then that either AlternatePerspective is **not** installed (MQQuickstart < 6) **or** that the intro sequence is not currently playing (MQ101 Stage < 10)
+Meaning to know if you can safely initialize your scripts you want to know if
+- MQ101 is past the critical sections (either entered the keep or fully completed) *OR*
+- AlternatePerspective is installed *AND* the intro is currently inactive
