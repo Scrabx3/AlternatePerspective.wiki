@@ -1,3 +1,10 @@
+# F.A.Q.
+
+## In the `Left for Dead` start, the debuff I receive stays active indefinitely
+The debuff received in this scenario is a [disease](https://en.uesp.net/wiki/Skyrim:Disease)
+
+# Common Issues
+
 ## The Game doesn't start / "New Game" results in an infinite Loading Screen
 Make sure you have no other Alternate Start mods installed beside Alternate Perspective.
 
@@ -44,6 +51,3 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 ## During the Intro, Alduin lands before Skaleis Shop but doesn't fly away again
 - This is a bug in the Vanilla which can happen at random.
 - It is safe to ignore this issue, you may just walk past him. Alduin should fly away once you get close to the Wall behind Skalei's shop and the intro will progress normally
-
-## In the `Left for Dead` start, the debuff I receive stays active indefinitely
-The debuff received in this scenario is a [disease](https://en.uesp.net/wiki/Skyrim:Disease)
