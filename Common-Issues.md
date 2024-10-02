@@ -29,10 +29,14 @@ This is most likely related to faulty meshes. Check your graphic setup and NPC o
 - If you cannot seem to get the carts to function correctly, consider meeting the Messenger a second time by navigating through the cellar and choosing one of the time skips he is offering to avoid the cart ride altogether.
 
 ## During the Intro, Alduin flies circles around the watchtower / sits (or snaps) on the tower without doing anything
-This is a bug in the Vanilla Game which can happen at random. The issue will usually correct itself within one minute of waiting. Alternatively, you can try to save and reload your game here or, if the Intro still does not progress, type the following into your console line by line: "setstage mq101 120"; "setstage mq101 130"; "setstage mq101 140". This should force the Intro to progress.
+- This is a bug in the Vanilla Game which can happen at random.
+- The issue will usually correct itself within one minute of waiting. Alternatively, you can try to save and reload your game here.
+- If the Intro still does not progress, type the following into your console line by line: "setstage mq101 120"; "setstage mq101 130"; "setstage mq101 140". This should force the Intro to progress.
 
 ## During the Intro, I followed Ralof into the Watchtower but Alduin does not break the Wall to jump through
-This is a bug in the Vanilla Game which can happen at random. If you encounter this, open the console: Click on the part of the wall which is normally being broken by Alduin and type "disable" to break the wall manually OR type "tcl" and clip through it
+- This is a bug in the Vanilla Game which can happen at random.
+- If you encounter this, open the console: Click on the part of the wall which is normally being broken by Alduin and type "disable" to break the wall manually OR type "tcl" and clip through it
 
 ## During the Intro, Alduin lands before Skaleis Shop but doesn't fly away again
-This is a bug in the Vanilla which can happen at random. It is safe to ignore this issue, you may just walk past him. Alduin should fly away once you get close to the Wall behind Skalei's shop and the intro will progress normally
+- This is a bug in the Vanilla which can happen at random.
+- It is safe to ignore this issue, you may just walk past him. Alduin should fly away once you get close to the Wall behind Skalei's shop and the intro will progress normally
