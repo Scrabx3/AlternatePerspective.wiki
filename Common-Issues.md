@@ -1,7 +1,7 @@
-### The Game doesn't start/I have an infinite Loading Screen when clicking on "New Game"
+## The Game doesn't start/I have an infinite Loading Screen when clicking on "New Game"
 Make sure you have no other Alternate Start mods installed beside Alternate Perspective.
 
-### In the Starting Cell, when talking to the Messenger, no menu appears
+## In the Starting Cell, when talking to the Messenger, no menu appears
 This should no longer happen if you are on V4.0 or higher. Ensure that the file `AlternatePerspectiveMenu.swf` is present in the mods translation folder.
 
 ### I have installed Add-Ons for Alternate Perspective but they do not appear in the Messenger's menu
