@@ -18,8 +18,8 @@ A basic .json structure is as follows:
   }
 ]
 ```
-This entry creates a new starting option in the menu under the name "Example Start." When this option is selected and the player attempts to exit the starting room, the quest with ID 0x123ABC in MyMod.esp will be initiated.  
-The text field should contain a short name (preferably 1-3 words) for the start option. Since this isn't a lot of space, I recommend to always include a description field to provide more context regarding the start option’s functionality:
+This entry creates a new starting option in the menu under the name "Example Start." When this option is selected and the player attempts to exit the starting room, the quest with ID `0x123ABC` in `MyMod.esp` will be started.  
+The text field should contain a short name (1-3 words) for the start option. Since this isn't a lot of space, I recommend to always include a description field to provide more context regarding the start option's functionality:
 ```json
 [
   {
