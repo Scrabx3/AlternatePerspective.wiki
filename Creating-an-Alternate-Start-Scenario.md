@@ -6,7 +6,7 @@ The menu system in **Alternate Perspective** is dynamically generated, enabling 
 The menu system relies on `.json` files for configuration and provides a schema file to validate the structure. It is highly recommended to use a text editor like VSCode or any other tool capable of validating `.json` files against the schema, in order to streamline your workflow. The schema in question is part of the repository, you can view it [here](https://github.com/Scrabx3/AlternatePerspective/blob/main/SKSE/AlternatePerspective/Schema/schema.json). There is also an `settings.json` file in the `.vscode` folder which can be used to setup the validation in VSCode.
 
 # Creating the json
-To add a new starting option to the **Alternate Perspective** menu, you must create a .json file that complies with the provided schema. This file specifies details such as the associated mod, quest ID, and the descriptions that will appear in the menu. In your working directory, create a new file at Data\\SKSE\\AlternatePerspective\\MyStart.json.
+To add a new starting option to the **Alternate Perspective** menu, you must create a .json file that complies with the provided schema. This file specifies details such as the associated mod, quest ID, and the descriptions that will appear in the menu. In your working directory, create a new file at `Data\\SKSE\\AlternatePerspective\\MyStart.json`.
 
 A basic .json structure is as follows:
 ```json
