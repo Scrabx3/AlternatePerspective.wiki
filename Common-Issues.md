@@ -21,7 +21,8 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 - If you are unable to use `Fuz Ro D-oh`, type "epc" into the console, and leave the inn. Ignore the NPC which are stuck in a Scene.
 
 ## My game crashes when leaving Helgen Inn
-This is most likely related to faulty meshes. Check your graphic setup and NPC overhauls. Ensure that all the Helgen NPC can be loaded in correctly. If the crash only occurs after starting the intro, you may check for the following NPC first: Stormcloak, Imperial and Thalmor Soldiers, Ulfric, Tullius, Elenwen, Hadvar and Ralof.
+- This is most likely related to faulty meshes. Check your graphic setup and NPC overhauls. Ensure that all the Helgen NPC can be loaded in correctly.
+- If the crash only occurs after starting the intro, you may check for the following NPC first: Stormcloak, Imperial and Thalmor Soldiers, Ulfric, Tullius, Elenwen, Hadvar and Ralof.
 
 ## The Carriages are glitching out
 - Carriages are incredibly sensitive to a variety of things in your game, such as lag or mods editing the area around Helgen in the most minor ways you can imagine (we are talking about `adding a butterfly in the carriages path`-minor).
