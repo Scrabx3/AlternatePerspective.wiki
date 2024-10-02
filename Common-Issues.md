@@ -24,8 +24,9 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 This is most likely related to faulty meshes. Check your graphic setup and NPC overhauls. Ensure that all the Helgen NPC can be loaded in correctly. If the crash only occurs after starting the intro, you may check for the following NPC first: Stormcloak, Imperial and Thalmor Soldiers, Ulfric, Tullius, Elenwen, Hadvar and Ralof.
 
 ## The Carriages are glitching out
-Carriages are incredibly sensitive to a variety of things in your game, such as lag or mods editing the area around Helgen in the most minor ways you can imagine (we are talking about `adding a butterfly in the carriages path`-minor). I recommend saving your game before exiting Helgen Inn, and reloading your safe should the carts glitch out. There is little I can do to fix this issue.
-If you cannot seem to get the carts to function correctly, consider meeting the Messenger a second time by navigating through the cellar and choosing one of the time skips he is offering to avoid the cart ride altogether.
+- Carriages are incredibly sensitive to a variety of things in your game, such as lag or mods editing the area around Helgen in the most minor ways you can imagine (we are talking about `adding a butterfly in the carriages path`-minor).
+- I recommend saving your game before exiting Helgen Inn, and reloading your safe should the carts glitch out. There is little I can do to fix this issue.
+- If you cannot seem to get the carts to function correctly, consider meeting the Messenger a second time by navigating through the cellar and choosing one of the time skips he is offering to avoid the cart ride altogether.
 
 ## During the Intro, Alduin flies circles around the watchtower / sits (or snaps) on the tower without doing anything
 This is a bug in the Vanilla Game which can happen at random. The issue will usually correct itself within one minute of waiting. Alternatively, you can try to save and reload your game here or, if the Intro still does not progress, type the following into your console line by line: "setstage mq101 120"; "setstage mq101 130"; "setstage mq101 140". This should force the Intro to progress.
