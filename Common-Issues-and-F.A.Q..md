@@ -49,3 +49,6 @@ Ensure the only mods overwriting AlternatePerspective.esp are patches made speci
 ## During the Intro, Alduin lands before Skaleis Shop but doesn't fly away again
 - This is a bug in the Vanilla which can happen at random.
 - It is safe to ignore this issue, you may just walk past him. Alduin should fly away once you get close to the Wall behind Skalei's shop and the intro will progress normally
+
+## After starting the intro and entering Helgen Keep, my UI stays invisible
+This is a bug in `TrueHUD` and has nothing to do with Alternate Perspective. The issue occurs in every instance where the Papyrus function `SetCartHUD()` is being used
