@@ -1,4 +1,4 @@
-## The Game doesn't start/I have an infinite Loading Screen when clicking on "New Game"
+## The Game doesn't start / I have an infinite Loading Screen when clicking on "New Game"
 Make sure you have no other Alternate Start mods installed beside Alternate Perspective.
 
 ## In the Starting Cell, when talking to the Messenger, no menu appears
