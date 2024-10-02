@@ -1,10 +1,8 @@
 # F.A.Q.
-
 ## In the `Left for Dead` start, the debuff I receive stays active indefinitely
 The debuff received in this scenario is a [disease](https://en.uesp.net/wiki/Skyrim:Disease)
 
 # Common Issues
-
 ## The Game doesn't start / "New Game" results in an infinite Loading Screen
 Make sure you have no other Alternate Start mods installed beside Alternate Perspective.
 
