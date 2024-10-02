@@ -81,4 +81,4 @@ This is a more advanced configuration, so let's break the suboptions array down 
 - The last suboption includes a `mod` field, meaning that the quest with ID `0xDEF987` will be loaded from `ExampleBirds.esp` rather than `MyMod.esp`.  
 Additionally, this suboption has a unique color field, which changes the color of the selection indicator when chosen. If the color is not specified, it will inherit the highlight color defined in the main option.
 
-Once you are done, save your fiel. Ensure it validates against the provided schema and that you save in the correct folder. Starting up the game with **Alternate Perspective** installed, you should be able to see your newly created option in the **Alternate Perspective**'s menu.
+Once you are done, save your file. Ensure it validates against the provided schema. Starting up the game with **Alternate Perspective** installed, you should be able to see your newly created option in **Alternate Perspective**'s menu.
