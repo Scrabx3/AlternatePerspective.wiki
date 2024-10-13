@@ -3,12 +3,12 @@ The menu system in **Alternate Perspective** is dynamically generated, enabling 
 # Prerequisites
 **Alternate Perspective** utilizes quests to create its alternate starting scenarios. Each starting option hence requires a dedicated quest, which must include a start fragment script to manage the specific behavior of that option. In particular, calling `Quest.Start()` should port the player to the required location, with all needed gear, start the required quests and scenes and anything else necessary to make the scenario playable. It is assumed that you have already created such a quest for your start.
 
-The menu system relies on `.json` files for configuration and provides a schema file to validate the structure. It is highly recommended to use a text editor like VSCode or any other tool capable of validating `.json` files against the schema, in order to streamline your workflow. The schema in question is part of the repository, you can view it [here](https://github.com/Scrabx3/AlternatePerspective/blob/main/SKSE/AlternatePerspective/Schema/schema.json). There is also an `settings.json` file in the `.vscode` folder which can be used to setup the validation in VSCode.
+The menu system relies on `.json` files for configuration and provides a schema file to validate the structure. It is highly recommended to use a text editor like VSCode or any other tool capable of validating `.json` files against the schema to streamline your workflow. The schema in question is part of the repository, you can view it [here](https://github.com/Scrabx3/AlternatePerspective/blob/main/SKSE/AlternatePerspective/Schema/schema.json). There is also an `settings.json` file in the `.vscode` folder which can be used to setup the validation in VSCode.
 
 # Creating the json
 To add a new starting option to the **Alternate Perspective** menu, you must create a .json file that complies with the provided schema. This file specifies details such as the associated mod, quest ID, and the descriptions that will appear in the menu. In your working directory, create a new file at `Data\\SKSE\\AlternatePerspective\\MyStart.json`.
 
-A basic .json structure is as follows:
+A basic `.json` structure is as follows:
 ```json
 [
   {
