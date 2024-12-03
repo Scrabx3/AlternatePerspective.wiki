@@ -35,8 +35,8 @@ If this is not the case, right click the mod again. This time, you want to selec
 Repeat this process until you successfully removed the LAL dependency.
 
 # Step 4: Alternate Perspective
-Now that you've gotten here, the only left to do is to inject your starting option into AP. First things first, you want the FormId of the quest you created in Step 0. Once you have the FormId you can close the CK and xEdit, we no longer need the Creation Kit at this point. In fact, at this point you won't be needing this guide anymore. On the side bar you find another page talking about how to create an Alternate Perspective event, head over there and follow the instructions there.  
-The quest id is the FormId you just collected, and the plugin name.. well.. that's self explanatory isn't it?  
+Now that you've gotten here, the only left to do is to inject your starting option into AP. First things first, you want the FormId of the quest you created in Step 0. Once you have the FormId you can close the CK and xEdit, we no longer need the Creation Kit at this point. In fact, at this point you won't be needing this guide anymore. On the side bar you find another page talking about [how to create an Alternate Perspective event](https://github.com/Scrabx3/AlternatePerspective/wiki/Creating-an-Alternate-Start-Scenario), head over there and follow the instructions.  
+The quest id mentioned there is the FormId you just collected, and the plugin name.. well.. that's self explanatory isn't it?  
 
 
 If you wonder where exactly the dependency to Alternate Perspective happens: It won't. One of the benefits of Alternate Perspective is that its integrations are completely silent, but since you made this conversion specifically to enable an Alternate Perspective integration, you can add one purely for documentation purposes either using xEdit or by loading the add-on plugin together with Alternate Perspective's plugin into the Creation Kit.
