@@ -42,6 +42,6 @@ The quest id mentioned there is the FormId you just collected, and the plugin na
 If you wonder where exactly the dependency to Alternate Perspective happens: It won't. One of the benefits of Alternate Perspective is that its integrations are completely silent, but since you made this conversion specifically to enable an Alternate Perspective integration, you can add one purely for documentation purposes either using xEdit or by loading the add-on plugin together with Alternate Perspective's plugin into the Creation Kit.
 
   
-You're done here now, good luck on and have fun testing!
+You're done here now, good luck and have fun testing!
 
 
