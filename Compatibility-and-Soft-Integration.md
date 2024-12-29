@@ -21,7 +21,7 @@ In the *Vanilla* game, MQ101 behaves the following way:
 In *Alternate Perspective*, the stages have been slightly expanded:
 - On `New Game` the stage will stagnate on `Stage 0`.
 - `Stage 1` enabled the Intro. The next time the player sleeps in Helgen's Inn, the intro will start.
-- `Stage 5` is set when sleeping the next time in Helgen's Inn. The altered intro sequence will start once the player leaves the Inn.
+- `Stage 5` is set when sleeping in Helgen's Inn while the Stage of MQ101 is `1`. The altered intro sequence will start once the player leaves the Inn.
 - Once the Player enters Helgen's exterior, the quest stages will follow the same behavior as in the Vanilla game, beginning at `Stage 10`.
 
 There are also some special quest stages:
