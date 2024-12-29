@@ -4,7 +4,7 @@ More interesting is that, unlike other Alternate Start mods, Alternate Perspecti
 ## MQQuickstart
 The GlobalVariable MQQuickstart is used by the game to distinct different behaviors of MQ101. In particular
 - a value of 0 signals that the default Vanilla Intro should be played
-- the values 1-4 represent different quick start behaviors used by the original devs
+- the values 1-4 represent different quick start behaviors used by the original devs.  
 Alternate Perspectives leverages this variable and sets it to
 - 6 for its own slightly altered Vanilla Intro
 - 7 for its own default behavior
@@ -20,7 +20,7 @@ In the *Vanilla* game, MQ101 behaves the following way:
 
 In *Alternate Perspective*, the stages have been slightly expanded:
 - On `New Game` the stage will stagnate on `Stage 0`.
-- Once the Intro is being enabled by talking to Helgen's Innkeeper, the Stage of MQ101 will be set to `Stage 1`.
+- `Stage 1` enabled the Intro. The next time the player sleeps in Helgen's Inn, the intro will start.
 - `Stage 5` is set when sleeping the next time in Helgen's Inn. The altered intro sequence will start once the player leaves the Inn.
 - Once the Player enters Helgen's exterior, the quest stages will follow the same behavior as in the Vanilla game, beginning at `Stage 10`.
 
