@@ -34,6 +34,7 @@ As a condition this would look like so:
 ```
 GetStage . MQ101 > 250 OR // or IsCompleted . MQ101 == 1
 GetValue . MQQuickstart > 5 AND
+GetStage . MQ101 > 250 OR // or IsCompleted . MQ101 == 1
 GetStage . MQ101 < 10
 ```
 Meaning to know if you can safely initialize your scripts you want to know if
